@@ -1,0 +1,13 @@
+# Optional reference configuration. The CLI flags are authoritative.
+# The default bounding box is approximate and should be replaced with an
+# official Bangkok boundary GeoJSON when accuracy matters.
+default_bbox:
+  min_lat: 13.45
+  min_lng: 100.30
+  max_lat: 13.96
+  max_lng: 100.95
+cell_size_km: 1.5
+minimum_rating: 4.0
+minimum_rating_count: 200
+max_subdivision_depth: 3
+minimum_cell_size_km: 0.1875
