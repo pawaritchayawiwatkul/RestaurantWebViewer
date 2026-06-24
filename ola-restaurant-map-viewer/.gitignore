@@ -28,3 +28,4 @@ vitest.config.js
 vitest.config.d.ts
 tailwind.config.js
 tailwind.config.d.ts
+.vercel
